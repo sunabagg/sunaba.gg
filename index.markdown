@@ -6,10 +6,10 @@ layout: home
 title: Home
 ---
 
-## A 3D First and Third Person Singleplayer and Multiplayer Sandbox game
+## A 3D game creation system
 
 
-Sunaba is a 3D First and Third Person Singleplayer and Multiplayer Sandbox game centered on User Generated Content. Inspired by games such as LittleBigPlanet, Roblox, Minecraft and Garry's Mod.
+Sunaba is a 3D game creation system for making and playing singleplayer and multiplayer games, in first and third person, centered on User Generated Content. Inspired by games such as LittleBigPlanet, Roblox, Minecraft and Garry's Mod.
 
 Sunaba is currently in development (version 0.7.37).
 
